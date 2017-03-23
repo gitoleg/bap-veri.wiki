@@ -3,8 +3,8 @@
 There are some graphs, describing verification of instruction lifting in different aspects.
 **Summary** is just a most representative graph, describing successful and error cases.
 **Error structure** adds some granularity to errors description. There are three kinds of errors that we are
-able to distinguish during instruction lifting. First of all it is a `disassemble error`, that means that disassembler doesn't know what to do with a given sequence of bytes. Next kind is a `completeness semantic error`, that relates to instructions, that aren't know for lifter. And 
-the last one, `soundness semantic error` relates to instructions that semantic is wrong in lifter.
+able to distinguish during instruction lifting. First of all it is a `disassemble error`, that means that disassembler doesn't know what to do with a given sequence of bytes. Next kind is a `completeness semantic error`, that relates to instructions, that aren't known for lifter. And 
+the last one, `soundness semantic error` relates to instructions whose semantic is wrong in lifter.
 **Total numbers** graphs show a number of instruction for every particular case.
 **Binary/Library code ratio** is a very interesting statistic that describes a ratio of code in 
 each binary, which part is inside a binary and which is in libraries.
