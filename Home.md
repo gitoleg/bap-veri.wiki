@@ -1,45 +1,27 @@
 # Description
-There are some graphs, describing verification of instruction lifting in different aspects.
-1. **Summary** is just a most representative graph, describing successful and error cases.
-2. **Error structure** adds some granularity to errors description. There are three kinds of errors that we are
-able to distinguish during instruction lifting. First of all it is a `disassemble error`, that means that disassembler doesn't know what to do with a given sequence of bytes. Next kind is a `completeness semantic error`, that relates to instructions, that aren't known for lifter. And 
-the last one, `soundness semantic error` relates to instructions whose semantic is wrong in lifter.
-3. **Total numbers** graphs show a number of instruction for every particular case.
-4. **Binary/Library code ratio** is a very interesting statistic that describes a ratio of code in 
-each binary, which part is inside a binary and which is in libraries.
-5. **Statistics** show a different statistics for binaries, the most interesting are `false negative` 
-and `statistic power`. First one describes a ratio of lost code, that actually could be reached in binary, but was lost on disassembling stage. And second one describes a ratio of new code in each binary, i.e. a code that provided by binary itself.
+The graphs show the current quality of BAP lifting and disassembling facilities. Each architecture is represented with 
+five kinds of graphs:
+- summary
+- error structure
+- instructions
+- binary/library ratio
+- stats
 
+A *summary* graph shows a percentage of successfully disassembled and lifted instructions over all tests. A *structure of the error* is shown in the next chart. We distinguish between three kinds of errors. A semantic soundness error occurs when an instruction was lifted incorrectly. A semantic completeness error designates that our lifters do not support this instruction. Finally, a disassembler error happens when the backend is unable to decode the provided chunk of code. The latter error shows a quality of the disassembler backend (LLVM in our case). An *instructions* graph shows total numbers and is helpful to get a grasp of how much data were processed during the experiment. A binary/library ratio graph shows how much time we spent in a library vs a binary in each experiment. And the last graph shows some descriptive statistics computed for each tested binary. Other than soundness and completeness error probabilities, that are described above, it also shows a likelihood of false negative error, that describes how much code our disassembler misses during the control flow graph reconstruction. 
 
-
+-------
 # Arm
-## Summary
+
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm/armv7:_summary.png]]
-
-## Errors structure
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm/armv7:_errors_structure.png]]
-
-## Total numbers
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm/armv7:_total_numbers.png]]
-
-## Binary/library code ratio
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm/armv7:_binary_library_code_ratio.png]]
-
-## Statistics
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm/armv7:_statistics.png]]
 
+------
 # x86_64
-## Summary
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64/x86_64:_summary.png]]
-
-## Errors structure
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64/x86_64:_errors_structure.png]]
-
-## Total numbers
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64/x86_64:_total_numbers.png]]
-
-## Binary/library code ratio
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64/x86_64:_binary_library_code_ratio.png]]
-
-## Statistics
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64/x86_64:_statistics.png]]
