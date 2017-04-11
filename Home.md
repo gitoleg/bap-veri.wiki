@@ -12,22 +12,22 @@ A *summary* graph shows a percentage of successfully disassembled and lifted ins
 -------
 # Arm
 [[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/errors-structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/total-numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/bin-lib-ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/stats.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/errors-structure.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/total-numbers.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/bin-lib-ratio.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/stats.png]]
 
 ------
 # x86_64
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/errors-structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/total-numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/bin-lib-ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/stats.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86-64_3.4_qemu/summary.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86-64_3.4_qemu/errors-structure.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86-64_3.4_qemu/total-numbers.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86-64_3.4_qemu/bin-lib-ratio.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86-64_3.4_qemu/stats.png]]
 
 ## x86
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_3.4_qemu_gcc/summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_3.4_qemu_gcc/errors-structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_3.4_qemu_gcc/total-numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_3.4_qemu_gcc/bin-lib-ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_3.4_qemu_gcc/stats.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86_3.4_qemu_gcc/summary.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86_3.4_qemu_gcc/errors-structure.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86_3.4_qemu_gcc/total-numbers.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86_3.4_qemu_gcc/bin-lib-ratio.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/x86_3.4_qemu_gcc/stats.png]]
