@@ -19,8 +19,8 @@ A *summary* graph shows a percentage of successfully disassembled and lifted ins
 
 ------
 # x86_64
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64_3.4_qemu/x86_64:_summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64_3.4_qemu/x86_64:_errors_structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64_3.4_qemu/x86_64:_total_numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64_3.4_qemu/x86_64:_binary_library_code_ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86_64_3.4_qemu/x86_64:_statistics.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_summary.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_errors_structure.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_total_numbers.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_binary_library_code_ratio.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_statistics.png]]
