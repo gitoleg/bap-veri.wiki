@@ -11,16 +11,16 @@ A *summary* graph shows a percentage of successfully disassembled and lifted ins
 
 -------
 # Arm
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/armv7:_summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/armv7:_errors_structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/armv7:_total_numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/armv7:_binary_library_code_ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/armv7:_statistics.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/summary.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/errors-structure.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/total-numbers.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/bin-lib-ratio.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/stats.png]]
 
 ------
 # x86_64
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_summary.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_errors_structure.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_total_numbers.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_binary_library_code_ratio.png]]
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/x86_64:_statistics.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/summary.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/errors-structure.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/total-numbers.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/bin-lib-ratio.png]]
+[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/x86-64_3.4_qemu/stats.png]]
