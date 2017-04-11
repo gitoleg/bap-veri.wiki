@@ -11,7 +11,7 @@ A *summary* graph shows a percentage of successfully disassembled and lifted ins
 
 -------
 # Arm
-[[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/summary.png]]
+[[https://github.com/gitoleg/bap-veri/blob/graphs/graph/arm_3.4_qemu/summary.png]]
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/errors-structure.png]]
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/total-numbers.png]]
 [[https://github.com/gitoleg/bil-verification/blob/graphs/graph/arm_3.4_qemu/bin-lib-ratio.png]]
